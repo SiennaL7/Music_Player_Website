@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>music player</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="main.css">
+        <!-- Latest compiled and minified CSS -->
+<!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+
+<!-- Latest compiled JavaScript -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
+
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    </head>
+    <body>
+        <div class="container" id="">
+            <div class="search_bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="query" placeholder="search..." onkeyup="search()"></input>
+
+            </div>
+            <div class="songs_list" id ="songs_list">
+                <button id="song0" class="songs_individual" click="load_track('assets/music/Dani California.mp3')">
+                    <div class="vinyl song_slot_vinyl">
+                        <img src="assets/stadium arcadium.jpg" class="placeholder_art"/>
+                    </div>
+                    <h1 class="song_title">song title</h1>
+                    <h2 class="artist">artist</h2>
+                    <div class="duration_circle"><h3>000</h3></div>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="container" id="play_side">
+            <div class="play_section">
+                <audio id="audio">
+                    <source src="assets/music/Dani California.mp3" type="audio/mp3" id="audio_source">
+
+                </audio>
+                <div class="vinyl play_vinyl" id = "play_vinyl">
+                        <script>
+
+                        </script>
+                    <div class="album_placeholder"></div>
+                    <div class="vinyl_groove container_2">
+                        <img class="item" src="assets/stadium arcadium.jpg" id="album_art"/>
+
+
+                    </div>
+
+                </div>
+
+
+                <h1 id="now_playing"></h1>
+
+                <h3 id="artist_now_playing"></h3>
+
+                <div class="play_bar">
+
+                    <div class="timestamps_bar">
+                        <h3 class="song_time" id="start_time">-:--</h3>
+                        <h3 class="song_time" id="end_time">-:--</h3>
+                    </div>
+
+
+
+                    <div class="timeline">
+                    <div class="progress_part" id="progress_part"></div>
+
+                    </div>
+                    <button class="play_button" id="play_button">
+
+                        <!-- <i class="fa-solid fa-play button_icon"></i> -->
+                        <!-- <button id="play-button-main"
+                            class="btn btn-secondary rounded-btn "
+                            type="  "> -->
+                            <i class="fa-solid fa-play" id="play_pause_icon"></i>
+                        <!-- </button> -->
+                    </button>
+                    <script>
+
+                    </script>
+                </div>
+
+            </div>
+        </div>
+
+    <script src="index.js"></script>
+    </body>
+</html>
