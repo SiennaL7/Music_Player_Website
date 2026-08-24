@@ -1,0 +1,1 @@
+make vinyl stop spinning when song ends
