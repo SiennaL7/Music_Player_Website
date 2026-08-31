@@ -76,14 +76,14 @@ audio_source = document.getElementById("audio_source")
 
 
 album_covers = {
-        "Stadium Arcadium" : "assets/stadium arcadium.jpg",
-        "Deadbeat" : "assets/deadbeat.webp",
-        "Toys in the Attic" : "assets/toys in the attic.jpg",
-        "Pocket Full of Kryptonite" : "assets/pocket full of kryptonite.webp",
+        "Stadium Arcadium" : "assets/Stadium Arcadium.jpg",
+        "Deadbeat" : "assets/Deadbeat.webp",
+        "Toys in the Attic" : "assets/Toys in the Attic.jpg",
+        "Pocket Full of Kryptonite" : "assets/Pocket Full of Kryptonite.webp",
         "America" : "assets/America.jpg",
-        "Sleeper Catcher" : "assets/sleeper catcher.jpg",
-        "Don't Look Back" : "assets/don't look back.webp",
-        "Escape" : "assets/escape.jpg"
+        "Sleeper Catcher" : "assets/Sleeper Catcher.jpg",
+        "Don't Look Back" : "assets/Don't Look Back.webp",
+        "Escape" : "assets/Escape.jpg"
 
 }
 
