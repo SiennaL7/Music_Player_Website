@@ -162,6 +162,8 @@ function load_track(track_dict){
         current_album_cover.src = album_covers[track_dict["album"]];
         document.getElementById("end_time").innerHTML = track_dict["length"];
         document.getElementById("start_time").innerHTML = "0:00";
+        current_album_cover.style.visibility = "";
+
 }
 
 song_container = document.getElementById("song0")
